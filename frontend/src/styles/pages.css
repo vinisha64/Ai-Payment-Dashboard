@@ -1,0 +1,234 @@
+/* ---------- Login page ---------- */
+.login-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-screen::before {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, var(--mint-glow), transparent 70%);
+  top: -200px;
+  right: -200px;
+  border-radius: 50%;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 44px 38px;
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.login-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.login-logo .dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+  background: var(--mint-500);
+  box-shadow: 0 0 16px var(--mint-500);
+}
+
+.login-card h1 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  margin: 18px 0 8px;
+}
+
+.login-card p {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.google-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 13px;
+  border-radius: var(--radius-sm);
+  background: #fff;
+  color: #1f1f1f;
+  font-weight: 600;
+  font-size: 14px;
+  border: none;
+}
+
+.google-btn:hover {
+  box-shadow: 0 6px 20px -6px rgba(255, 255, 255, 0.3);
+}
+
+.login-features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 32px;
+  text-align: left;
+}
+
+.login-features div {
+  font-size: 11px;
+  color: var(--text-muted);
+  padding: 10px;
+  border-radius: 10px;
+  background: var(--ink-900);
+  border: 1px solid var(--border-soft);
+}
+
+.login-features strong {
+  display: block;
+  color: var(--text-primary);
+  font-size: 12px;
+  margin-bottom: 3px;
+}
+
+/* ---------- Add / Send Money ---------- */
+.pay-card {
+  max-width: 460px;
+  padding: 28px;
+}
+
+.amount-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--ink-900);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-sm);
+  padding: 4px 14px;
+  margin-bottom: 18px;
+}
+
+.amount-input-wrap span {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  color: var(--text-muted);
+}
+
+.amount-input-wrap input {
+  border: none;
+  background: transparent;
+  font-family: var(--font-mono);
+  font-size: 26px;
+  color: var(--text-primary);
+  outline: none;
+  width: 100%;
+}
+
+.quick-amounts {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.quick-amounts button {
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-soft);
+  background: var(--surface-700);
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-family: var(--font-mono);
+}
+
+.quick-amounts button:hover {
+  border-color: var(--mint-500);
+  color: var(--mint-400);
+}
+
+.field-group {
+  margin-bottom: 16px;
+}
+
+/* ---------- Analytics ---------- */
+.chart-panel {
+  padding: 22px;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+
+.chart-legend .item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.chart-legend .swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+}
+
+/* ---------- Profile ---------- */
+.profile-hero {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 26px;
+  margin-bottom: 22px;
+}
+
+.profile-hero img {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 3px solid var(--mint-500);
+}
+
+.profile-hero h2 {
+  font-family: var(--font-display);
+  font-size: 20px;
+}
+
+.profile-hero p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  margin-top: 3px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+}
+
+.info-tile {
+  padding: 18px;
+}
+
+.info-tile .label {
+  margin-bottom: 6px;
+}
+
+.info-tile .value {
+  font-size: 15px;
+  font-weight: 600;
+}
