@@ -2,8 +2,6 @@
 
 A full-stack payment dashboard combining Razorpay payments, Firebase authentication and real-time database, and Claude AI-powered fraud/anomaly detection on every transaction.
 
-## 🌐 Live Demo
-🔗 (add your deployed link here once hosted)
 
 ## ✨ Features
 
@@ -28,6 +26,8 @@ A full-stack payment dashboard combining Razorpay payments, Firebase authenticat
 - Chart.js
 
 ## 📁 Project Structure
+
+```text
 ai-payment-dashboard/
 │── backend/
 │   ├── config/
@@ -38,26 +38,39 @@ ai-payment-dashboard/
 │   ├── src/
 │   └── index.html
 │── firestore.rules
+```
 
 ## 🚀 Getting Started
 
-Clone the repository
+### Clone the repository
+
+```bash
 git clone https://github.com/vinisha64/Ai-Payment-Dashboard.git
+```
 
-Navigate to the project
+### Navigate to the project
+
+```bash
 cd Ai-Payment-Dashboard
+```
 
-Install dependencies
+### Install dependencies
+
+```bash
 cd backend && npm install
 cd ../frontend && npm install
+```
 
-Set up environment variables
+### Set up environment variables
 
 Copy `.env.example` to `.env` in both `backend` and `frontend`, then add your Razorpay keys, Anthropic API key, and Firebase credentials.
 
-Run the project
+### Run the project
+
+```bash
 cd backend && npm run dev
 cd frontend && npm run dev
+```
 
 Open `http://localhost:5173` in your browser.
 
@@ -67,7 +80,7 @@ Open `http://localhost:5173` in your browser.
 - [Firebase](https://firebase.google.com/docs)
 - [Anthropic Claude API](https://docs.anthropic.com)
 
-## Future Improvements
+## 🚀 Future Improvements
 
 - Live deployment (Render/Vercel + Firebase Hosting)
 - 5-day spending forecast using AI
@@ -76,7 +89,8 @@ Open `http://localhost:5173` in your browser.
 - Push notifications for flagged transactions
 - Export to PDF statements
 
-## Author
+## 👩‍💻 Author
 
 **Vinisha Sweedal Saldanha**
-GitHub: [@vinisha64](https://github.com/vinisha64)
+
+GitHub: https://github.com/vinisha64
