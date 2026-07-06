@@ -1,30 +1,33 @@
-🏦 AI Payment Dashboard
+# 🏦 AI Payment Dashboard
+
 A full-stack payment dashboard combining Razorpay payments, Firebase authentication and real-time database, and Claude AI-powered fraud/anomaly detection on every transaction.
-🌐 Live Demo
+
+## 🌐 Live Demo
 🔗 (add your deployed link here once hosted)
-✨ Features
 
-Google Sign-In with per-user data isolation
-Add money via real Razorpay checkout (test mode) with server-side signature verification
-Simulated send-money transfers with balance checks
-Every transaction scored for anomalies by Claude AI (unusual amount, timing, merchant, frequency)
-Real-time transaction feed synced instantly across tabs/devices via Firestore
-Analytics: spend trends, income vs expense, category breakdown
-Category budgets with progress tracking and over-budget alerts
-Search, filter, and CSV export of transaction history
-Dark/light theme toggle
-Fully responsive design for desktop and mobile
+## ✨ Features
 
-🛠️ Tech Stack
+- Google Sign-In with per-user data isolation
+- Add money via real Razorpay checkout (test mode) with server-side signature verification
+- Simulated send-money transfers with balance checks
+- Every transaction scored for anomalies by Claude AI (unusual amount, timing, merchant, frequency)
+- Real-time transaction feed synced instantly across tabs/devices via Firestore
+- Analytics: spend trends, income vs expense, category breakdown
+- Category budgets with progress tracking and over-budget alerts
+- Search, filter, and CSV export of transaction history
+- Dark/light theme toggle
+- Fully responsive design for desktop and mobile
 
-React 18 + Vite
-Node.js + Express
-Firebase Authentication + Cloud Firestore
-Razorpay Payment Gateway
-Anthropic Claude API
-Chart.js
+## 🛠️ Tech Stack
 
-📁 Project Structure
+- React 18 + Vite
+- Node.js + Express
+- Firebase Authentication + Cloud Firestore
+- Razorpay Payment Gateway
+- Anthropic Claude API
+- Chart.js
+
+## 📁 Project Structure
 ai-payment-dashboard/
 │── backend/
 │   ├── config/
@@ -35,35 +38,45 @@ ai-payment-dashboard/
 │   ├── src/
 │   └── index.html
 │── firestore.rules
-🚀 Getting Started
+
+## 🚀 Getting Started
+
 Clone the repository
 git clone https://github.com/vinisha64/Ai-Payment-Dashboard.git
+
 Navigate to the project
 cd Ai-Payment-Dashboard
+
 Install dependencies
 cd backend && npm install
 cd ../frontend && npm install
+
 Set up environment variables
-Copy .env.example to .env in both backend and frontend, then add your Razorpay keys, Anthropic API key, and Firebase credentials.
+
+Copy `.env.example` to `.env` in both `backend` and `frontend`, then add your Razorpay keys, Anthropic API key, and Firebase credentials.
+
 Run the project
 cd backend && npm run dev
 cd frontend && npm run dev
-Open http://localhost:5173 in your browser.
-📌 APIs Used
 
-Razorpay API — https://razorpay.com/docs/
-Firebase — https://firebase.google.com/docs
-Anthropic Claude API — https://docs.anthropic.com
+Open `http://localhost:5173` in your browser.
 
-Future Improvements
+## 📌 APIs Used
 
-Live deployment (Render/Vercel + Firebase Hosting)
-5-day spending forecast using AI
-Multi-currency support
-Recurring payments / subscriptions
-Push notifications for flagged transactions
-Export to PDF statements
+- [Razorpay API](https://razorpay.com/docs/)
+- [Firebase](https://firebase.google.com/docs)
+- [Anthropic Claude API](https://docs.anthropic.com)
 
-Author
-Vinisha Sweedal Saldanha
-GitHub: https://github.com/vinisha64
+## Future Improvements
+
+- Live deployment (Render/Vercel + Firebase Hosting)
+- 5-day spending forecast using AI
+- Multi-currency support
+- Recurring payments / subscriptions
+- Push notifications for flagged transactions
+- Export to PDF statements
+
+## Author
+
+**Vinisha Sweedal Saldanha**
+GitHub: [@vinisha64](https://github.com/vinisha64)
